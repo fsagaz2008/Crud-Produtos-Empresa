@@ -20,4 +20,3 @@ O sistema cadastra, lista, altera e exclui produtos (código, descrição, preç
 ## Autor
 
 Fernando Sagaz Melo — [github.com/fsagaz2008](https://github.com/fsagaz2008/Crud-Produtos-Empresa)
-Data: 02/12/2026
