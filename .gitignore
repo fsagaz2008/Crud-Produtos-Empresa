@@ -1,0 +1,6 @@
+# Arquivo com a senha do MySQL: nunca enviar para o GitHub
+db.properties
+
+# Arquivos gerados na compilacao
+bin/
+*.class

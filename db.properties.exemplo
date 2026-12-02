@@ -1,0 +1,6 @@
+# Modelo do arquivo de conexao com o MySQL
+# 1. Copie este arquivo e renomeie a copia para db.properties
+# 2. Troque SUA_SENHA_AQUI pela senha do root do MySQL
+url=jdbc:mysql://localhost:3306/empresa_a
+usuario=root
+senha=SUA_SENHA_AQUI
